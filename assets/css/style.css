@@ -829,3 +829,5 @@ a.pb:hover h3{color:var(--red)}a.pb:hover .arrow{background:var(--red);border-co
 html:not(.editing) .ph.miss{display:none}
 html:not(.editing) .pair:not(:has(.ph:not(.miss))),html:not(.editing) .triad:not(:has(.ph:not(.miss))){display:none}
 html:not(.editing) .pair:has(.ph.miss){grid-template-columns:1fr}
+/* nome do arquivo só aparece no modo imagens */
+html:not(.editing) .ph .tag,html:not(.editing) .gi .tag{display:none}
