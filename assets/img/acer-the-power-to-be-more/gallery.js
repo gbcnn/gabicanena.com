@@ -1,0 +1,31 @@
+/* Ordem da galeria deste case. Gerado pelo modo imagens, pode editar à mão. */
+window.GB_GALLERY = window.GB_GALLERY || {};
+window.GB_GALLERY["acer-the-power-to-be-more"] = [
+ "gallery-01.webp",
+ "gallery-02.webp",
+ "gallery-03.webp",
+ "gallery-04.webp",
+ "gallery-06.webp",
+ "gallery-08.webp",
+ "gallery-09.webp",
+ "gallery-10.webp",
+ "gallery-11.webp",
+ "gallery-12.webp",
+ "gallery-13.webp",
+ "gallery-14.webp",
+ "gallery-15.webp",
+ "gallery-16.webp",
+ "gallery-17.webp",
+ "gallery-18.webp",
+ "gallery-19.webp",
+ "gallery-20.webp",
+ "gallery-21.webp",
+ "gallery-28.webp",
+ "gallery-22.webp",
+ "gallery-23.webp",
+ "gallery-24.webp",
+ "gallery-25.webp",
+ "gallery-26.webp",
+ "gallery-27.webp",
+ "gallery-29.webp"
+];
